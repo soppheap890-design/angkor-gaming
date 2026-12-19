@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ag_black">
+
+    <!-- 3D Angkor Wat Silhouette -->
+    <ImageView
+        android:id="@+id/iv_splash_art"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.58"
+        android:contentDescription="@string/cd_angkor_art"
+        android:scaleType="centerCrop"
+        android:src="@drawable/img_angkor_centerpiece" />
+
+    <!-- Animated Red Ember Particles -->
+    <com.angkor.game.NeonParticleView
+        android:id="@+id/splash_particles"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_vignette_bottom" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <!-- Emblem with Red Neon Glow -->
+        <ImageView
+            android:id="@+id/iv_splash_logo"
+            android:layout_width="132dp"
+            android:layout_height="132dp"
+            android:background="@drawable/bg_icon_badge"
+            android:contentDescription="@string/app_name"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_launcher_art" />
+
+        <TextView
+            android:id="@+id/tv_splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:fontFamily="@font/orbitron"
+            android:letterSpacing="0.12"
+            android:shadowColor="#FFFF2020"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="22"
+            android:text="@string/app_name"
+            android:textColor="@color/ag_white"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:fontFamily="@font/rajdhani"
+            android:letterSpacing="0.18"
+            android:text="PREMIUM GAME BOOSTER"
+            android:textColor="@color/ag_neon_red"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <!-- Loading Progress Bar -->
+        <ProgressBar
+            android:id="@+id/pb_splash_loading"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="220dp"
+            android:layout_height="6dp"
+            android:layout_marginTop="36dp"
+            android:max="100"
+            android:progress="0"
+            android:progressBackgroundTint="#33FFFFFF"
+            android:progressTint="@color/ag_neon_red" />
+
+        <TextView
+            android:id="@+id/tv_splash_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/rajdhani"
+            android:letterSpacing="0.08"
+            android:text="INITIALIZING TELEMETRY…"
+            android:textColor="@color/ag_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Footer Branding -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="40dp"
+        android:fontFamily="@font/orbitron"
+        android:letterSpacing="0.14"
+        android:text="@string/powered_by"
+        android:textColor="@color/ag_text_secondary"
+        android:textSize="10sp" />
+
+</FrameLayout>

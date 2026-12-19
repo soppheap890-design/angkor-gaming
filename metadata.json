@@ -1,0 +1,6 @@
+{
+  "name": "ANGKOR GAMING",
+  "description": "Premium black-and-red Android gaming booster and real-time hardware telemetry dashboard powered by PHEAP_KHMER.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

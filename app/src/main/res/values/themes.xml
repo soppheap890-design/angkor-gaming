@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AngkorGaming" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ag_neon_red</item>
+        <item name="colorPrimaryContainer">@color/ag_dark_red</item>
+        <item name="colorSecondary">@color/ag_dark_red</item>
+        <item name="colorOnPrimary">@color/ag_white</item>
+        <item name="android:windowBackground">@color/ag_black</item>
+        <item name="android:colorBackground">@color/ag_black</item>
+        <item name="colorSurface">@color/ag_surface</item>
+        <item name="colorOnSurface">@color/ag_white</item>
+        <item name="android:statusBarColor">@color/ag_black</item>
+        <item name="android:navigationBarColor">@color/ag_nav_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/rajdhani</item>
+        <item name="fontFamily">@font/rajdhani</item>
+        <item name="android:textColorPrimary">@color/ag_white</item>
+        <item name="android:textColorSecondary">@color/ag_text_secondary</item>
+    </style>
+
+    <style name="AngkorDialogTheme" parent="ThemeOverlay.Material3.Dark">
+        <item name="colorPrimary">@color/ag_neon_red</item>
+        <item name="colorSurface">@color/ag_surface</item>
+        <item name="android:background">@color/ag_surface</item>
+        <item name="android:textColorPrimary">@color/ag_white</item>
+        <item name="android:textColorSecondary">@color/ag_text_secondary</item>
+    </style>
+
+    <style name="AngkorBottomNavActiveText" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/orbitron</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="AngkorBottomNavInactiveText" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/rajdhani</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+</resources>

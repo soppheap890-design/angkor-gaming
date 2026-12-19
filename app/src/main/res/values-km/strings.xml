@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ANGKOR GAMING</string>
+    <string name="app_brand_short">អង្គរ</string>
+    <string name="app_version_label">v1.0.0</string>
+    <string name="powered_by">អភិវឌ្ឍដោយ PHEAP_KHMER</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ទំព័រដើម</string>
+    <string name="nav_games">ហ្គេម</string>
+    <string name="nav_monitor">តាមដាន</string>
+    <string name="nav_tools">ឧបករណ៍</string>
+    <string name="nav_about">អំពី</string>
+
+    <!-- Home Dashboard -->
+    <string name="boost_gaming">បង្កើនល្បឿន</string>
+    <string name="boosting">កំពុងបង្កើន…</string>
+    <string name="boosted_ready">រួចរាល់</string>
+    <string name="status_optimal">ល្អបំផុត</string>
+    <string name="status_balanced">មានតុល្យភាព</string>
+    <string name="status_heavy">ផ្ទុកខ្ពស់</string>
+    <string name="status_thermal_warn">កំដៅខ្ពស់</string>
+    <string name="panel_device_performance">ដំណើរការឧបករណ៍</string>
+    <string name="panel_gaming_tools">ឧបករណ៍ហ្គេម</string>
+    <string name="metric_cpu">CPU</string>
+    <string name="metric_ram">RAM</string>
+    <string name="metric_battery">ថ្ម</string>
+    <string name="metric_temp">សីតុណ្ហភាព</string>
+    <string name="metric_storage">អង្គផ្ទុក</string>
+    <string name="metric_fps">UI FPS</string>
+    <string name="fps_estimate_note">អត្រាបង្ហាញអេក្រង់ប៉ាន់ស្មាន</string>
+    <string name="live_label">ផ្ទាល់</string>
+
+    <!-- Tool Titles -->
+    <string name="tool_fps_boost">បង្កើន FPS</string>
+    <string name="tool_fps_monitor">FPS HUD</string>
+    <string name="tool_cpu_monitor">តាមដាន CPU</string>
+    <string name="tool_ram_monitor">តាមដាន RAM</string>
+    <string name="tool_network_monitor">បណ្តាញ</string>
+    <string name="tool_game_library">បណ្ណាល័យហ្គេម</string>
+    <string name="tool_game_mode">របៀបហ្គេម</string>
+    <string name="tool_device_info">ព័ត៌មានឧបករណ៍</string>
+    <string name="tool_temp_monitor">កំដៅ</string>
+    <string name="tool_settings">ការកំណត់</string>
+
+    <!-- Game Library -->
+    <string name="games_title">បណ្ណាល័យហ្គេម</string>
+    <string name="games_search_hint">ស្វែងរកហ្គេម ឬកម្មវិធី…</string>
+    <string name="games_recent">ទើបលេងថ្មីៗ</string>
+    <string name="games_favorites">ចូលចិត្ត</string>
+    <string name="games_all">ហ្គេមទាំងអស់</string>
+    <string name="games_empty_title">មិនមានហ្គេម</string>
+    <string name="games_empty_desc">ចុច + បន្ថែមហ្គេម ដើម្បីបញ្ចូលកម្មវិធីដែលបានដំឡើង។</string>
+    <string name="btn_play">លេង</string>
+    <string name="btn_add_game">បន្ថែមហ្គេម</string>
+    <string name="btn_close">បិទ</string>
+    <string name="btn_cancel">បោះបង់</string>
+    <string name="btn_apply">អនុវត្ត</string>
+    <string name="btn_open_settings">បើកការកំណត់</string>
+
+    <!-- Monitor & Settings & About -->
+    <string name="monitor_title">តាមដានផ្ទាល់</string>
+    <string name="tools_title">ឧបករណ៍ហ្គេម</string>
+    <string name="game_mode_title">របៀបហ្គេម</string>
+    <string name="settings_title">ការកំណត់</string>
+    <string name="settings_language">ភាសា</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_km">ភាសាខ្មែរ (Khmer)</string>
+    <string name="settings_reset">កំណត់ឡើងវិញ</string>
+    <string name="about_title">អំពីកម្មវិធី</string>
+    <string name="about_developer_label">អ្នកអភិវឌ្ឍន៍</string>
+    <string name="about_privacy_title">គោលការណ៍ឯកជនភាព</string>
+    <string name="about_copyright">រក្សាសិទ្ធិ © 2026 ANGKOR GAMING</string>
+</resources>

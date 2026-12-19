@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ag_black">#FF070707</color>
+    <color name="ag_black_deep">#FF040405</color>
+    <color name="ag_surface">#FF111318</color>
+    <color name="ag_secondary_surface">#FF191B22</color>
+    <color name="ag_glass">#E6111318</color>
+    <color name="ag_glass_light">#DD191B22</color>
+    <color name="ag_glass_stroke">#55FF2020</color>
+    <color name="ag_glass_stroke_subtle">#2AFFFFFF</color>
+    <color name="ag_dark_red">#FF8B0000</color>
+    <color name="ag_crimson_mid">#FFCC1010</color>
+    <color name="ag_neon_red">#FFFF2020</color>
+    <color name="ag_neon_red_glow">#4DFF2020</color>
+    <color name="ag_neon_red_soft">#22FF2020</color>
+    <color name="ag_white">#FFFFFFFF</color>
+    <color name="ag_text_secondary">#FF9297A3</color>
+    <color name="ag_text_muted">#FF6C7280</color>
+    <color name="ag_status_ok">#FF22E584</color>
+    <color name="ag_status_warn">#FFFFB020</color>
+    <color name="ag_status_hot">#FFFF2020</color>
+    <color name="ag_status_info">#FF38BDF8</color>
+    <color name="ag_divider">#22FFFFFF</color>
+    <color name="ag_ripple">#44FF2020</color>
+    <color name="ag_nav_bg">#F50B0C10</color>
+    <color name="ag_hud_bg">#D9111318</color>
+</resources>

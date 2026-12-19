@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ANGKOR GAMING</string>
+    <string name="app_brand_short">ANGKOR</string>
+    <string name="app_version_label">v1.0.0</string>
+    <string name="powered_by">POWERED BY PHEAP_KHMER</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">HOME</string>
+    <string name="nav_games">GAMES</string>
+    <string name="nav_monitor">MONITOR</string>
+    <string name="nav_tools">TOOLS</string>
+    <string name="nav_about">ABOUT</string>
+
+    <!-- Home Dashboard -->
+    <string name="boost_gaming">BOOST GAMING</string>
+    <string name="boosting">OPTIMIZING…</string>
+    <string name="boosted_ready">BOOSTED</string>
+    <string name="status_optimal">OPTIMAL</string>
+    <string name="status_balanced">BALANCED</string>
+    <string name="status_heavy">HIGH LOAD</string>
+    <string name="status_thermal_warn">THERMAL WARN</string>
+    <string name="panel_device_performance">DEVICE PERFORMANCE</string>
+    <string name="panel_gaming_tools">GAMING TOOLS</string>
+    <string name="metric_cpu">CPU</string>
+    <string name="metric_ram">RAM</string>
+    <string name="metric_battery">BATTERY</string>
+    <string name="metric_temp">TEMP</string>
+    <string name="metric_storage">STORAGE</string>
+    <string name="metric_fps">UI FPS</string>
+    <string name="fps_estimate_note">Estimated display refresh cadence</string>
+    <string name="live_label">LIVE</string>
+
+    <!-- Tool Titles -->
+    <string name="tool_fps_boost">FPS BOOST</string>
+    <string name="tool_fps_monitor">FPS HUD</string>
+    <string name="tool_cpu_monitor">CPU MONITOR</string>
+    <string name="tool_ram_monitor">RAM MONITOR</string>
+    <string name="tool_network_monitor">NETWORK</string>
+    <string name="tool_game_library">GAME LIBRARY</string>
+    <string name="tool_game_mode">GAME MODE</string>
+    <string name="tool_device_info">DEVICE INFO</string>
+    <string name="tool_temp_monitor">THERMAL</string>
+    <string name="tool_settings">SETTINGS</string>
+
+    <!-- Boost Results -->
+    <string name="boost_result_title">OPTIMIZATION REPORT</string>
+    <string name="boost_result_note">Note: Android restricts standard apps from modifying CPU/GPU clock frequencies or force-closing protected system services.</string>
+    <string name="btn_close">CLOSE</string>
+    <string name="btn_cancel">CANCEL</string>
+    <string name="btn_apply">APPLY</string>
+    <string name="btn_open_settings">OPEN SETTINGS</string>
+    <string name="btn_grant">GRANT</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_add_game">ADD GAME</string>
+
+    <!-- Game Library -->
+    <string name="games_title">GAME LIBRARY</string>
+    <string name="games_search_hint">Search installed games or apps…</string>
+    <string name="games_recent">RECENTLY PLAYED</string>
+    <string name="games_favorites">FAVORITES</string>
+    <string name="games_all">ALL GAMES</string>
+    <string name="games_empty_title">NO GAMES FOUND</string>
+    <string name="games_empty_desc">Tap + ADD GAME to manually add any installed app to your library.</string>
+    <string name="games_add_title">ADD APP TO LIBRARY</string>
+    <string name="games_launch_error">Unable to launch this app.</string>
+    <string name="games_added">Added to library</string>
+    <string name="games_removed">Removed from library</string>
+    <string name="games_count_format">%1$d GAMES</string>
+
+    <!-- Monitor -->
+    <string name="monitor_title">LIVE TELEMETRY</string>
+    <string name="monitor_tab_cpu">CPU</string>
+    <string name="monitor_tab_ram">RAM</string>
+    <string name="monitor_tab_net">NETWORK</string>
+    <string name="monitor_tab_temp">THERMAL</string>
+    <string name="monitor_tab_fps">FPS HUD</string>
+    <string name="monitor_cpu_arch">Processor / ABI</string>
+    <string name="monitor_cpu_cores">CPU Cores</string>
+    <string name="monitor_cpu_source">Source</string>
+    <string name="monitor_ram_total">Total RAM</string>
+    <string name="monitor_ram_used">Used RAM</string>
+    <string name="monitor_ram_free">Available RAM</string>
+    <string name="monitor_net_status">Connection</string>
+    <string name="monitor_net_type">Transport</string>
+    <string name="monitor_net_down">Download</string>
+    <string name="monitor_net_up">Upload</string>
+    <string name="monitor_net_ping">Ping Latency</string>
+    <string name="monitor_net_quality">Quality</string>
+    <string name="monitor_temp_battery">Battery Temp</string>
+    <string name="monitor_temp_status">Thermal Status</string>
+    <string name="monitor_temp_health">Battery Health</string>
+    <string name="monitor_temp_warn_banner">High temperature detected! Pause charging or lower screen brightness while gaming.</string>
+    <string name="monitor_fps_disclaimer">Measured via Choreographer on app/overlay rendering loop. Android blocks non-root apps from reading another game\'s internal frame buffer FPS.</string>
+    <string name="hud_start">ENABLE FLOATING HUD</string>
+    <string name="hud_stop">DISABLE FLOATING HUD</string>
+    <string name="hud_permission_title">OVERLAY PERMISSION</string>
+    <string name="hud_permission_msg">Allow Draw Over Other Apps to display the floating FPS, CPU, RAM &amp; temperature HUD while gaming.</string>
+    <string name="hud_position">HUD Position</string>
+    <string name="hud_opacity">HUD Opacity</string>
+    <string name="hud_compact">Compact Mode</string>
+    <string name="hud_show_fps">Show FPS</string>
+    <string name="hud_show_temp">Show Temp</string>
+    <string name="hud_show_cpu_ram">Show CPU / RAM</string>
+
+    <!-- Tools & Game Mode -->
+    <string name="tools_title">GAMING TOOLS</string>
+    <string name="game_mode_title">GAME MODE</string>
+    <string name="game_mode_subtitle">System Shortcuts &amp; Focus Controls</string>
+    <string name="gm_dnd">Do Not Disturb</string>
+    <string name="gm_dnd_desc">Open DND settings to mute calls &amp; alerts</string>
+    <string name="gm_brightness">Display &amp; Brightness</string>
+    <string name="gm_brightness_desc">Adjust screen brightness &amp; refresh rate</string>
+    <string name="gm_wifi">Wi-Fi Settings</string>
+    <string name="gm_wifi_desc">Switch to low-latency 5 GHz Wi-Fi</string>
+    <string name="gm_touch">Pointer &amp; Touch</string>
+    <string name="gm_touch_desc">Open system input &amp; pointer settings</string>
+    <string name="gm_battery">Battery Saver</string>
+    <string name="gm_battery_desc">Disable throttling &amp; review app battery</string>
+    <string name="gm_hud">Floating FPS HUD</string>
+    <string name="gm_hud_desc">Toggle live overlay telemetry bar</string>
+    <string name="gm_quick_launch">QUICK LAUNCH</string>
+    <string name="privilege_notice">System Limitation Notice: CPU/GPU governor tuning, kernel tweaks, and forced network routing require root or OEM system signatures and are not simulated.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_appearance">APPEARANCE &amp; LANGUAGE</string>
+    <string name="settings_dark_theme">Obsidian Dark Theme</string>
+    <string name="settings_dark_theme_desc">Red-accented AMOLED dark cockpit theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_km">ភាសាខ្មែរ (Khmer)</string>
+    <string name="settings_hud">HUD &amp; EFFECTS</string>
+    <string name="settings_fps_hud">Floating FPS HUD</string>
+    <string name="settings_fps_hud_desc">Show live overlay bar over games</string>
+    <string name="settings_temp_hud">Temperature Alert &amp; HUD</string>
+    <string name="settings_temp_hud_desc">Display thermal readout and warnings</string>
+    <string name="settings_animations">UI Glow Animations</string>
+    <string name="settings_animations_desc">Animated particles and pulsing neon rings</string>
+    <string name="settings_sfx">Sound &amp; Haptic Effects</string>
+    <string name="settings_sfx_desc">Tactile feedback on boost and taps</string>
+    <string name="settings_system">SYSTEM</string>
+    <string name="settings_reset">Reset All Settings</string>
+    <string name="settings_reset_confirm">Restore default preferences, HUD options, and language?</string>
+    <string name="settings_reset_done">Settings restored to default</string>
+    <string name="settings_app_info">App Information</string>
+
+    <!-- About -->
+    <string name="about_title">ABOUT</string>
+    <string name="about_developer_label">DEVELOPER</string>
+    <string name="about_developer_name">PHEAP_KHMER</string>
+    <string name="about_version_title">APP VERSION</string>
+    <string name="about_social_title">CONNECT</string>
+    <string name="about_telegram">Telegram Channel</string>
+    <string name="about_telegram_sub">Community &amp; updates</string>
+    <string name="about_youtube">YouTube Channel</string>
+    <string name="about_youtube_sub">Guides &amp; gaming showcases</string>
+    <string name="about_link_placeholder">Set your official link in AboutActivity.java before release.</string>
+    <string name="about_privacy_title">PRIVACY POLICY</string>
+    <string name="about_privacy_summary">ANGKOR GAMING reads hardware telemetry locally on your device only. No analytics, personal files, or usage records leave your phone.</string>
+    <string name="about_copyright">Copyright © 2026 ANGKOR GAMING</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_angkor_art">3D Angkor Wat gaming centerpiece artwork</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_power">Quick Boost</string>
+    <string name="cd_profile">About Developer</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_app_icon">App icon</string>
+</resources>
