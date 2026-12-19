@@ -28,9 +28,6 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Accept licenses and install Android 37
         run: |
           yes | sdkmanager --licenses >/dev/null
